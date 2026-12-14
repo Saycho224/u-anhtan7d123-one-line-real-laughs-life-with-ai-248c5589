@@ -1,5 +1,9 @@
 # SPDX-License-Identifier: MIT
-"""Write the one-line entry to the output location."""
+"""Write the one-line entry to the output location.
+
+Validation happens before writing; the entry text itself is copied
+unchanged from entry.txt on every run.
+"""
 
 from pathlib import Path
 
@@ -27,5 +31,6 @@ def main() -> None:
         pass
 
 
+# Standard entry-point guard.
 if __name__ == "__main__":
     main()
